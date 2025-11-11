@@ -57,6 +57,7 @@
             this.textNumber.Font = new System.Drawing.Font("微軟正黑體", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.textNumber.Location = new System.Drawing.Point(39, 48);
             this.textNumber.Name = "textNumber";
+            this.textNumber.ReadOnly = true;
             this.textNumber.Size = new System.Drawing.Size(700, 61);
             this.textNumber.TabIndex = 0;
             // 
